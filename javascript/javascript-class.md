@@ -1,4 +1,4 @@
-#javascript-note-class
+# javascript-note-class
 JavaScript 类
 JavaScript 是面向对象的语言，但 JavaScript 不使用类。
 在 JavaScript 中，不会创建类，也不会通过类来创建对象（就像在其他面向对象的语言中那样）。
